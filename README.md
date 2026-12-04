@@ -8,5 +8,7 @@ Rezolvarea laboratoarelor pentru materia **Prelucrarea Semnalelor** (opțional p
 - [x] **Lab 2:** Adăugat
 - [x] **Lab 3:** Adăugat
 - [x] **Lab 4:** Adăugat
-- [ ] **Lab x, x >=5:** Locked
+- [x] **Lab 5:** Adăugat
+- [x] **Lab 6:** Adăugat
+- [ ] **Lab x, x >=7:** Locked
 
